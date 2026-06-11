@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "804003140675",
+    "project_id": "mad-aflevering",
+    "storage_bucket": "mad-aflevering.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804003140675:android:01572b1a3527387f5df0f6",
+        "android_client_info": {
+          "package_name": "com.MAD.CookbookPlusPlus"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "804003140675-grflojh1h6q76t94tpjdmsuv5tuma4lg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.MAD.CookbookPlusPlus",
+            "certificate_hash": "781745d58b9533a86fc06440ac04d531ce0ce265"
+          }
+        },
+        {
+          "client_id": "804003140675-lh8sbmf63pscnlqkv1l9u9nbb04j0dbi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEzG3VenUtVs6wJ19bgGLkf40A3FGocvc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "804003140675-lh8sbmf63pscnlqkv1l9u9nbb04j0dbi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

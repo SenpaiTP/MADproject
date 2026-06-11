@@ -1,0 +1,15 @@
+<resources>
+    <!-- Main app theme: AppCompat base for FirebaseUI -->
+    <style name="Theme.MADGruppeAflevering" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- You can optionally define primary colors if needed -->
+    </style>
+
+    <!-- Translucent theme for FirebaseUI KickoffActivity -->
+    <style name="Theme.MADGruppeAflevering.Translucent" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>
